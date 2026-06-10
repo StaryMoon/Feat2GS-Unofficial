@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the original paper."
+title: "Feat2GS: Probing Visual Foundation Models with Gaussian Splatting"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Minghao
+repository-code: "https://github.com/StaryMoon/Feat2GS-Unofficial"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Feat2GS: Probing Visual Foundation Models with Gaussian Splatting"
+  authors:
+  - family-names: Chen
+    given-names: Yue
+  - family-names: Chen
+    given-names: Xingyu
+  - family-names: Chen
+    given-names: Anpei
+  - family-names: Pons-Moll
+    given-names: Gerard
+  - family-names: Xiu
+    given-names: Yuliang
+  conference: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  year: 2025
+  url: "https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Feat2GS_Probing_Visual_Foundation_Models_with_Gaussian_Splatting_CVPR_2025_paper.html"
